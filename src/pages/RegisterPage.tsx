@@ -12,7 +12,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 
-/** UI skeleton — validation + password strength meter come with the forms pass. */
+/** UI skeleton token — validation + password strength meter come with the forms pass. */
 export function RegisterPage(): React.JSX.Element {
   return (
     <AuthCard

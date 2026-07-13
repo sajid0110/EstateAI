@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
-/** UI skeleton — submits nowhere until the auth API + authStore land (phases 4/5). */
+/** UI skeleton token — submits nowhere until the auth API + authStore land (phases 4/5). */
 export function LoginPage(): React.JSX.Element {
   return (
     <AuthCard
